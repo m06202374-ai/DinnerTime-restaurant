@@ -1,0 +1,28 @@
+body{
+    background-color: black;
+}
+.navbar{
+    padding: 15px;
+}
+ul{ 
+    list-style: none;
+    margin-right: 70px;
+    margin-left: 500px;
+    border: solid lightgray;
+}
+a{
+    color: gold;
+    font-family: monospace;
+    text-decoration: none;
+    font-size: 35px;
+}
+li{
+    display: inline;
+    padding: 10px;
+}
+h1{
+    text-align: center;
+    color: chocolate;
+    margin-top: 300px;
+    font-size: 50px;
+}

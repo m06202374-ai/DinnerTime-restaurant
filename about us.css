@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+p{
+    color: goldenrod;
+    margin-top: 50px;
+    font-size: xx-large;
+}
